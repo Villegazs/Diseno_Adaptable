@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const header = document.getElementById('site-header');
   const nav = document.getElementById('main-nav');
   const toggle = document.getElementById('nav-toggle');
+  if (!header || !nav || !toggle) return;
 
   // Mobile menu
   const setMenu = (open) => {
@@ -62,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('ask-form');
   const input = document.getElementById('ask-input');
   const hint = document.getElementById('ask-hint');
-  form.addEventListener('submit', (e) => {
+  if (form) form.addEventListener('submit', (e) => {
     e.preventDefault();
     const question = input.value.trim();
     if (question.length < 10) {
@@ -77,5 +78,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Footer year
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
 });

@@ -563,3 +563,4 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .when .h2, .when strong { color: #000; }
   .js .reveal { opacity: 1; transform: none; }
 }
+.feature-links { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }

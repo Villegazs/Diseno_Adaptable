@@ -64,3 +64,12 @@ images/             # Fotos, logos y certificados
 
 - Desarrollo: `npm start` (Parcel) · Producción: `npm run build` → `dist/` (Firebase Hosting).
 - Para cambiar el número de WhatsApp, actualiza `WHATSAPP_NUMBER` en `js/main.js` y los enlaces `wa.me` de `index.html`.
+
+### Página del test epigenético
+
+`test-epigenetico.html` (estilo editorial) explica el test con dos escenas 3D hechas con Three.js (cargado desde CDN; si no hay WebGL se muestra una foto):
+
+- `js/dispositivo.js`: modelo animado del escáner en 4 pasos (muestra → escaneo → laboratorio → informe).
+- `js/epigenetico.js`: hélice de ADN interactiva con las 7 áreas que analiza el test. El contenido de cada área está en la lista `CATS` al inicio del archivo.
+
+`index-bold.html` + `css/styles-bold.css` es una versión alternativa ("bold modern") de la página principal; la versión por defecto es `index.html`.
