@@ -49,3 +49,18 @@ presentadas en el siguiente orden:
 
 > Mismo link para todos los prototipos: https://www.figma.com/design/q22q1LlwHCfvucr0JP3XGX/Wireframe-dise%C3%B1o-adaptable?node-id=0-1&t=IEVbg4ZLgm02eDnn-1
 
+
+## Sitio actual (una sola página)
+
+El sitio se unificó en una única página (`index.html`) con navegación por secciones: Sobre mí, Servicios, ¿Cuándo consultar?, Opiniones, Preguntas frecuentes y Contacto.
+
+```
+index.html          # Página única
+css/styles.css      # Estilos (paleta y tipografía en :root)
+js/main.js          # Menú móvil, animaciones, pregunta → WhatsApp
+images/             # Fotos, logos y certificados
+  aliados/          # Logos de marcas aliadas
+```
+
+- Desarrollo: `npm start` (Parcel) · Producción: `npm run build` → `dist/` (Firebase Hosting).
+- Para cambiar el número de WhatsApp, actualiza `WHATSAPP_NUMBER` en `js/main.js` y los enlaces `wa.me` de `index.html`.

@@ -1,105 +1,473 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title> <!--Es lo que se ve en la pestaña del navegador -->
-    <link rel="stylesheet" href="css/main.css">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400&family=Roboto:wght@700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Victoria Morales · Médica Fisiatra en Medellín</title>
+  <meta name="description" content="Dra. María Victoria Morales, especialista en Medicina Física y Rehabilitación en El Poblado, Medellín. Manejo del dolor crónico, infiltraciones, toxina botulínica, rehabilitación y test epigenético.">
+  <meta name="theme-color" content="#F6F1E9">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dra. Victoria Morales · Médica Fisiatra">
+  <meta property="og:description" content="Medicina Física y Rehabilitación con un enfoque humano. El Poblado, Medellín.">
+  <meta property="og:image" content="images/dra-victoria-morales.jpg">
+  <meta property="og:locale" content="es_CO">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Dra. María Victoria Morales",
+    "medicalSpecialty": "PhysicalMedicine",
+    "telephone": "+573152932213",
+    "email": "consulta@dramariavictoria.com",
+    "image": "images/dra-victoria-morales.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Cra. 25B #16A Sur-211",
+      "addressLocality": "Medellín",
+      "addressRegion": "Antioquia",
+      "addressCountry": "CO"
+    },
+    "openingHours": ["Mo-Fr 08:00-18:00", "Sa 08:00-13:00"]
+  }
+  </script>
 </head>
-
 <body>
-  <nav>
-      <a href="index.html">
-          <div class = "logo"></div>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9L12 2.8Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="Dra. Victoria Morales, inicio">
+        <img src="images/logo.png" alt="Dra. Victoria Morales · Médica Fisiatra" width="757" height="366">
       </a>
-      <div class="menu-toggle" id="menu-toggle">
-          &#9776; <!-- Símbolo de hamburguesa -->
-      </div>
-      <ul id="menu-items">
-          <li><a href="sobre_mi.html">Sobre Mí</a></li>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="testimonios.html">Testimonios</a></li>
-          <li><a href="preguntas_frecuentes.html">Preguntas Frecuentes</a></li>
-      </ul>
-  </nav>
 
+      <nav class="main-nav" id="main-nav" aria-label="Principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/573152932213" class="btn btn-ink nav-cta" target="_blank" rel="noopener">Agendar cita</a>
+      </nav>
 
-    <section class = "presentacion_profesional animate-section">
-      <div class = "display_flex">
-        <div class = "text_profesional">
-          <h1 class = "nombre_profesional">
-            Dra Victoria Morales
-          </h1>
-          <p class = "nombre_profesional">
-            Especialista en Medicina Física y Rehabilitación
-          </p> 
-          <button class = "boton_pc">
-            <a href="" id="whatsapp-link">Contactar</a>
-          </button>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Medicina Física y Rehabilitación · Medellín</p>
+          <h1 class="display">Volver a moverte <em>sin dolor</em> es posible.</h1>
+          <p class="lead">Soy la Dra. María Victoria Morales, médica fisiatra. Te acompaño con un diagnóstico claro, un plan hecho a tu medida y el tiempo necesario para escucharte.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/573152932213" class="btn btn-ink" target="_blank" rel="noopener">
+              <svg class="ico"><use href="#i-whatsapp"/></svg> Agendar por WhatsApp
+            </a>
+            <a href="#servicios" class="btn btn-ghost">Ver servicios <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt>2008</dt>
+              <dd>Especialista · Universidad de Antioquia</dd>
+            </div>
+            <div>
+              <dt>81</dt>
+              <dd>Opiniones verificadas en Doctoralia</dd>
+            </div>
+            <div>
+              <dt>El Poblado</dt>
+              <dd>Consultorio con parqueadero</dd>
+            </div>
+          </dl>
         </div>
-    <img class = "foto_profesional"src="images/Foto_DraVictoriaMorales.png" alt="">
-      </div>
-  </section>
-  <section class = "servicio">
-    <div class = "display_flex">
-    <div class ="specific_service_box animate-section">
-            <h2>
-      Servicios Especializados en Rehabilitación
-    </h2>
-    <img class = "imagen_servicio"src="images/ProcedimientoCelular.png" alt="">
-    <p class = "desarrollo_servicio">
-      Ofrezco una gama de procedimientos especializados para el tratamiento del dolor y la mejora de la movilidad, que incluyen infiltraciones peritendinosas o de bursa para el alivio del dolor osteomuscular, bloqueos musculares para tratar contracturas y síndrome miofascial, y manejo de bruxismo con toxina botulínica.
-    </p>
-    <a href="servicios.html">
-      <button class = "boton">
-        Más
-      </button>
-    </a>
-    </div>
-      <div class ="specific_service_box animate-section">
-            <h2>
-              Servicios Especializados en Bienestar General
-    </h2>
-    <img class = "imagen_servicio"src="images/TestEpigenetico2Celular.png" alt="">
-    <p class = "desarrollo_servicio">
-      Ofrecemos un innovador Test de Marcadores Epigenéticos, diseñado para identificar desequilibrios nutricionales y ambientales que impactan en la salud. Este análisis se realiza mediante una muestra rápida y sencilla de cabello de la zona occipital, la cual es escaneada con tecnología avanzada. Los resultados, analizados en Alemania.
-    </p>
-    <a href="servicios.html">
-      <button class = "boton">
-        Más
-      </button>
-    </a>
-    </div>
-   </div>
-  </section>
-  <section class = "menu_pie">
-    <a class = "texto_pie" href="index.html">Inicio</a>
-    <div class = "linea"></div>
-    <a class = "texto_pie" href="sobre_mi.html">Sobre Mí</a>
-    <div class = "linea"></div>
-    <a class = "texto_pie" href="servicios.html">Servicios</a>
-    <div class = "linea"></div>
-    <a class = "texto_pie" href="testimonios.html">Testimonios</a>
-    <div class = "linea"></div>
-    <a class = "texto_pie" href="preguntas_frecuentes.html">Preguntas Frecuentes</a>
-    <div class = "linea"></div>
-    <a class = "texto_pie" href="contacto.html">Contáctanos</a>
-  </section>
-  <section class = "pie_contacto">
-    <p>+57 305 4241832</p>
-    <div>
-      
-    </div>
-      <div id = "circle">
-      </div>
-    <p> @dra.victoriamorales.fisiatra</p>
-  </section>
-  <script src="js/menu.js"></script>
-  <script src="js/animation.js"></script>
-  <script src="js/whatsapp.js"></script>
 
+        <figure class="hero-portrait">
+          <img src="images/dra-victoria-morales.jpg" alt="La Dra. María Victoria Morales sonriendo en su consultorio" width="855" height="1280" fetchpriority="high">
+          <figcaption class="hero-quote">
+            <span class="stars" aria-label="5 de 5 estrellas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <q>Nos hizo sentir totalmente escuchados.</q>
+            <span class="who">Jaime A. · Doctoralia</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Sobre mí ============ -->
+    <section class="section about" id="sobre-mi">
+      <div class="wrap">
+        <p class="section-tag"><span>01</span> Sobre mí</p>
+
+        <div class="about-grid">
+          <div class="about-intro reveal">
+            <h2 class="h2">Una medicina que mira a la persona completa, no solo a la lesión.</h2>
+            <p>Soy médica especialista en Fisiatría, dedicada a mejorar tu calidad de vida a través de un enfoque integral en el manejo del dolor y las disfunciones musculoesqueléticas.</p>
+            <p>Mi consulta se basa en un diagnóstico clínico y funcional. A partir de él te propongo un tratamiento personalizado para recuperarte de lesiones, adaptarte en situaciones de discapacidad y optimizar tu bienestar.</p>
+
+            <ul class="principles">
+              <li>
+                <h3>Escucha y diagnóstico</h3>
+                <p>Tiempo para entender tu historia, explicar con calma y asegurar que comprendas tu tratamiento.</p>
+              </li>
+              <li>
+                <h3>Plan a tu medida</h3>
+                <p>Cada paciente recibe un plan diseñado para sus necesidades, su ritmo y sus metas.</p>
+              </li>
+              <li>
+                <h3>Trato humano</h3>
+                <p>Técnicas actuales con la calidez de alguien que disfruta lo que hace.</p>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="about-photo reveal">
+            <img src="images/consulta-pacientes.png" alt="La doctora atendiendo a un paciente junto a su equipo" loading="lazy" width="360" height="202">
+            <figcaption>En consulta, trabajando junto al equipo de rehabilitación.</figcaption>
+          </figure>
+        </div>
+
+        <div class="credentials">
+          <h3 class="credentials-title">Trayectoria</h3>
+          <ol class="timeline">
+            <li class="reveal">
+              <figure><img src="images/diploma-udea.png" alt="Diploma de Especialista en Medicina Física y Rehabilitación de la Universidad de Antioquia" loading="lazy" width="360" height="288"></figure>
+              <div>
+                <span class="year">2008</span>
+                <h4>Especialista en Medicina Física y Rehabilitación</h4>
+                <p>Universidad de Antioquia, Medellín.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <figure><img src="images/congreso-berlin-2015.png" alt="Certificado de participación en el 9.º Congreso Mundial de la ISPRM en Berlín" loading="lazy" width="360" height="255"></figure>
+              <div>
+                <span class="year">2015</span>
+                <h4>9.º Congreso Mundial de la ISPRM</h4>
+                <p>International Society of Physical and Rehabilitation Medicine · Berlín, Alemania.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="allies">
+            <p>Trabajo con</p>
+            <ul>
+              <li><img src="images/aliados/epixlife.png" alt="Epixlife" loading="lazy"></li>
+              <li><img src="images/aliados/dysport.png" alt="Dysport" loading="lazy"></li>
+              <li><img src="images/aliados/botox.png" alt="Botox" loading="lazy"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Servicios ============ -->
+    <section class="section services" id="servicios">
+      <div class="wrap">
+        <p class="section-tag"><span>02</span> Servicios</p>
+        <div class="section-head">
+          <h2 class="h2">Tratamientos para el dolor, la movilidad y el bienestar.</h2>
+          <p>Todo empieza con una consulta de valoración. Desde ahí definimos juntos el camino más adecuado para ti.</p>
+        </div>
+
+        <ol class="service-list">
+          <li class="reveal">
+            <span class="num">01</span>
+            <h3>Consulta de fisiatría</h3>
+            <div>
+              <p>Evaluación del dolor, la movilidad y la función. Diagnóstico clínico y funcional con un plan de tratamiento claro y por escrito.</p>
+              <ul class="chips"><li>Valoración integral</li><li>Plan personalizado</li><li>Seguimiento</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">02</span>
+            <h3>Manejo del dolor crónico</h3>
+            <div>
+              <p>Enfoque multidisciplinario para el dolor persistente: terapias físicas, ejercicio, procedimientos y educación para reducir el dolor y recuperar tu calidad de vida.</p>
+              <ul class="chips"><li>Lumbalgia y cervicalgia</li><li>Hombro doloroso</li><li>Fibromialgia</li><li>Artritis</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">03</span>
+            <h3>Infiltraciones</h3>
+            <div>
+              <p>Aplicación de medicamentos antiinflamatorios o analgésicos en articulaciones, tendones o bursas para aliviar el dolor osteomuscular y la inflamación.</p>
+              <ul class="chips"><li>Bursitis</li><li>Tendinopatías</li><li>Epicondilitis</li><li>Periarticulares</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">04</span>
+            <h3>Bloqueos y toxina botulínica</h3>
+            <div>
+              <p>Bloqueos musculares para contracturas y síndrome miofascial. Toxina botulínica para el manejo de la espasticidad y del bruxismo.</p>
+              <ul class="chips"><li>Espasticidad</li><li>Síndrome miofascial</li><li>Bruxismo</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">05</span>
+            <h3>Rehabilitación</h3>
+            <div>
+              <p>Programas de recuperación funcional después de una cirugía, una lesión deportiva o una condición neuromuscular, y para mantener la independencia en el adulto mayor.</p>
+              <ul class="chips"><li>Postquirúrgica</li><li>Deportiva</li><li>Neuromuscular</li><li>Adulto mayor</li></ul>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="num">06</span>
+            <h3>Test epigenético</h3>
+            <div>
+              <p>Un análisis no invasivo que identifica desequilibrios nutricionales y ambientales que influyen en tu salud.</p>
+              <ul class="chips"><li>Bienestar general</li><li>Nutrición</li></ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="procedures">
+          <figure class="reveal">
+            <img src="images/infiltraciones.png" alt="Aplicación de una infiltración en la muñeca" loading="lazy" width="360" height="202">
+            <figcaption>Infiltraciones para el alivio del dolor osteomuscular.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="images/toxina-botulinica.png" alt="Aplicación de toxina botulínica en el brazo de un paciente" loading="lazy" width="360" height="202">
+            <figcaption>Toxina botulínica en el manejo de la espasticidad.</figcaption>
+          </figure>
+        </div>
+
+        <article class="feature reveal" aria-labelledby="epi-title">
+          <div class="feature-media">
+            <img src="images/test-epigenetico.png" alt="Escaneo de una muestra de cabello en el equipo de análisis epigenético" loading="lazy" width="640" height="362">
+          </div>
+          <div class="feature-body">
+            <p class="eyebrow">Bienestar general</p>
+            <h3 class="h3" id="epi-title">¿Cómo funciona el test epigenético?</h3>
+            <ol class="steps">
+              <li><strong>Muestra rápida.</strong> Tomamos cuatro cabellos de la zona occipital, de forma segura y no invasiva.</li>
+              <li><strong>Análisis.</strong> La muestra se escanea y los resultados se analizan en un laboratorio especializado en Alemania.</li>
+              <li><strong>Recomendaciones.</strong> Con los resultados te doy pautas personalizadas de alimentación, ejercicio y hábitos.</li>
+            </ol>
+            <a href="https://wa.me/573152932213?text=Hola%20Dra.%20Morales%2C%20quisiera%20informaci%C3%B3n%20sobre%20el%20test%20epigen%C3%A9tico." class="link-arrow" target="_blank" rel="noopener">Pedir información <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Cuándo consultar ============ -->
+    <section class="section when" aria-labelledby="when-title">
+      <div class="wrap">
+        <p class="section-tag on-dark"><span>03</span> ¿Cuándo consultar?</p>
+        <div class="when-grid">
+          <h2 class="h2" id="when-title">Si el dolor o la falta de movilidad <em>ya cambiaron tu rutina</em>, es momento de una valoración.</h2>
+          <ul class="when-list">
+            <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Dolor lumbar o cervical</strong> que persiste y afecta tus actividades diarias.</span></li>
+            <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Movilidad reducida</strong> para caminar o hacer lo que antes hacías sin esfuerzo.</span></li>
+            <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Después de una cirugía</strong> ortopédica o neurológica que requiere rehabilitación.</span></li>
+            <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Lesiones deportivas</strong> recurrentes o que no terminan de sanar.</span></li>
+            <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Debilidad o pérdida de sensibilidad</strong>, espasticidad o problemas de coordinación.</span></li>
+            <li><svg class="ico"><use href="#i-check"/></svg><span><strong>Adultos mayores</strong> que buscan fuerza, equilibrio e independencia.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Opiniones ============ -->
+    <section class="section reviews" id="opiniones">
+      <div class="wrap">
+        <p class="section-tag"><span>04</span> Opiniones</p>
+        <div class="section-head">
+          <h2 class="h2">Lo que dicen mis pacientes.</h2>
+          <p>
+            <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            81 opiniones verificadas en Doctoralia.
+            <a class="link-arrow" href="https://www.doctoralia.co/maria-victoria-morales-vergara/medico-fisiatra-rehabilitador/medellin#profile-reviews" target="_blank" rel="noopener">Ver todas <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </p>
+        </div>
+
+        <figure class="review-feature reveal">
+          <blockquote>«La doc nos hizo sentir totalmente escuchados. Su atención al detalle, su calidez humana… te explica todo con total calma y paciencia y se asegura de que entiendas el tratamiento y cuidado. ¡Excelente profesional!»</blockquote>
+          <figcaption><strong>Jaime Arenas</strong> · Doctoralia, cita verificada · Oct 2025</figcaption>
+        </figure>
+
+        <div class="review-grid">
+          <figure class="review reveal">
+            <blockquote>«Es mi primera vez con la doctora pero se sintió como si la conociera de siempre. Súper cálida, explícita con la información, te hace sentir segura en el proceso de recuperación. La recomiendo totalmente.»</blockquote>
+            <figcaption><strong>Nathalia R.</strong><span>Dolor crónico osteomuscular · Doctoralia · Ago 2025</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«He sentido una gran mejora y en estos momentos estoy libre de dolor. Volvería a usar sus servicios sin duda alguna. También es un gran ser humano.»</blockquote>
+            <figcaption><strong>Héctor Castañeda</strong><span>Paciente desde EE. UU.</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Muchas gracias, doc. Se me quitó el dolor, me siento muy feliz.»</blockquote>
+            <figcaption><strong>Carolina Osorio</strong><span>Infiltración de tendón · Doctoralia · Nov 2025</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Excelente profesional, persona muy humana. Te explica sumamente bien y claro tanto el diagnóstico como el tratamiento. Salí muy satisfecho de la consulta y la recomiendo ampliamente.»</blockquote>
+            <figcaption><strong>Nelson M. Pizano Maya</strong><span>Paciente</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Excelente atención. La empatía con la experiencia del paciente es notable; es muy clara con la información y te brinda todas las posibilidades para mejorar tu estado de salud y calidad de vida.»</blockquote>
+            <figcaption><strong>Natalia</strong><span>Medicina Física y Rehabilitación · Doctoralia · Jun 2025</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Mi hermano y yo nos hicimos el test genético y es muy interesante. La doctora es muy clara con su explicación y además nos ayudó a corregir las necesidades de vitaminas y minerales.»</blockquote>
+            <figcaption><strong>Francisco Velásquez</strong><span>Test epigenético</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Le gusta lo que hace y se nota en la consulta. Es un trato humano.»</blockquote>
+            <figcaption><strong>Mary Sol Ramírez</strong><span>Dolor crónico osteomuscular · Doctoralia · Sep 2025</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Excelente médica, profesional y ser humano. Empática, muy interesada en ayudar al paciente, en controlar el dolor y sus causas. Muy recomendada.»</blockquote>
+            <figcaption><strong>Catalina Escobar Uribe</strong><span>Paciente</span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <blockquote>«Excelente el servicio, las instalaciones y la atención… ¡súper recomendada!»</blockquote>
+            <figcaption><strong>Mayi Benavides</strong><span>Medicina Física y Rehabilitación · Doctoralia · Nov 2025</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Preguntas frecuentes ============ -->
+    <section class="section faq" id="preguntas">
+      <div class="wrap faq-grid">
+        <div class="faq-aside">
+          <p class="section-tag"><span>05</span> Preguntas</p>
+          <h2 class="h2">Preguntas frecuentes.</h2>
+          <p>Lo que más me preguntan antes de la primera consulta.</p>
+
+          <form class="ask" id="ask-form">
+            <label for="ask-input">¿No encuentras tu respuesta? Escríbeme.</label>
+            <textarea id="ask-input" name="pregunta" rows="3" placeholder="Escribe tu pregunta…" required minlength="10"></textarea>
+            <button type="submit" class="btn btn-ink"><svg class="ico"><use href="#i-whatsapp"/></svg> Enviar por WhatsApp</button>
+            <p class="ask-hint" id="ask-hint" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>¿Cuál es la diferencia entre un fisiatra y un fisioterapeuta?</summary>
+            <p>El fisiatra es un médico especialista en Medicina Física y Rehabilitación que diagnostica y trata condiciones musculoesqueléticas, neurológicas y de dolor crónico. Evalúa el cuadro clínico, realiza tratamientos médicos (como infiltraciones) y establece el plan de rehabilitación integral. El fisioterapeuta se enfoca en aplicar los ejercicios y técnicas de rehabilitación; ambos trabajan en conjunto.</p>
+          </details>
+          <details name="faq">
+            <summary>¿Qué condiciones trata un fisiatra?</summary>
+            <p>Una amplia gama: dolor crónico, lesiones deportivas, enfermedades neuromusculares, espasticidad, problemas de movilidad y patologías como artritis, lumbalgias, hombro doloroso y fibromialgia, entre otras.</p>
+          </details>
+          <details name="faq">
+            <summary>¿Qué son las infiltraciones y cuándo se usan?</summary>
+            <p>Son inyecciones de agentes antiinflamatorios o analgésicos aplicadas en articulaciones, músculos o áreas periarticulares. Se usan para reducir el dolor y la inflamación en condiciones como bursitis, tendinopatías, hombro doloroso y epicondilitis.</p>
+          </details>
+          <details name="faq">
+            <summary>¿Cómo ayuda un fisiatra con el dolor crónico?</summary>
+            <p>Con un enfoque multidisciplinario que incluye terapias físicas, ejercicio, bloqueos musculares, infiltraciones y, cuando es necesario, remisión para manejo psicológico. El objetivo es reducir el dolor, mejorar la movilidad y tu calidad de vida.</p>
+          </details>
+          <details name="faq">
+            <summary>¿En qué consiste el tratamiento de la espasticidad?</summary>
+            <p>Incluye la aplicación de toxina botulínica para relajar los músculos tensos, bloqueos neuromusculares, ejercicios de estiramiento y rehabilitación funcional, para mejorar la movilidad y reducir el dolor en pacientes con enfermedades neurológicas.</p>
+          </details>
+          <details name="faq">
+            <summary>¿Cuándo debo consultar a un fisiatra?</summary>
+            <p>Si tienes dolor persistente, limitaciones de movilidad, necesitas rehabilitación después de una cirugía, sufres lesiones deportivas recurrentes o presentas síntomas neuromusculares que afectan tu calidad de vida.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contacto ============ -->
+    <section class="section contact" id="contacto">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="section-tag"><span>06</span> Contacto</p>
+          <h2 class="display display-sm">Da el primer paso hacia tu <em>recuperación</em>.</h2>
+          <a href="https://wa.me/573152932213?text=Hola%20Dra.%20Morales%2C%20quisiera%20agendar%20una%20cita." class="btn btn-ink btn-lg" target="_blank" rel="noopener">
+            <svg class="ico"><use href="#i-whatsapp"/></svg> Agendar por WhatsApp
+          </a>
+
+          <ul class="contact-list">
+            <li>
+              <svg class="ico"><use href="#i-phone"/></svg>
+              <div><span>Teléfono y WhatsApp</span><a href="tel:+573152932213">+57 315 293 2213</a></div>
+            </li>
+            <li>
+              <svg class="ico"><use href="#i-mail"/></svg>
+              <div><span>Correo</span><a href="mailto:consulta@dramariavictoria.com">consulta@dramariavictoria.com</a></div>
+            </li>
+            <li>
+              <svg class="ico"><use href="#i-pin"/></svg>
+              <div><span>Consultorio</span>Cra. 25B #16A Sur-211, El Poblado, Medellín<small>Con parqueadero</small></div>
+            </li>
+            <li>
+              <svg class="ico"><use href="#i-clock"/></svg>
+              <div><span>Horario</span>Lunes a viernes · 8:00 a. m. – 6:00 p. m.<br>Sábados · 8:00 a. m. – 1:00 p. m.<small>Domingos con cita previa</small></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="map">
+          <iframe title="Mapa del consultorio en El Poblado, Medellín" src="https://maps.google.com/maps?q=Cra.%2025B%20%2316A%20Sur-211%2C%20El%20Poblado%2C%20Medell%C3%ADn&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo-teal.png" alt="Dra. Victoria Morales · Médica Fisiatra" width="757" height="366" loading="lazy">
+        <p>Medicina Física y Rehabilitación con un enfoque humano.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <h4>Navegación</h4>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div>
+        <h4>Contacto</h4>
+        <a href="tel:+573152932213">+57 315 293 2213</a>
+        <a href="mailto:consulta@dramariavictoria.com">consulta@dramariavictoria.com</a>
+        <p>Cra. 25B #16A Sur-211<br>El Poblado, Medellín</p>
+      </div>
+      <div>
+        <h4>Sígueme</h4>
+        <a href="https://www.instagram.com/dra.victoriamorales.fisiatra/" target="_blank" rel="noopener" class="with-ico"><svg class="ico"><use href="#i-instagram"/></svg> @dra.victoriamorales.fisiatra</a>
+        <a href="https://www.doctoralia.co/maria-victoria-morales-vergara/medico-fisiatra-rehabilitador/medellin" target="_blank" rel="noopener" class="with-ico"><svg class="ico"><use href="#i-star"/></svg> Perfil en Doctoralia</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="year">2025</span> Dra. María Victoria Morales. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573152932213" class="wa-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
 </body>
-
 </html>
